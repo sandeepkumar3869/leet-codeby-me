@@ -14,9 +14,9 @@ Welcome to my repository, where I document my journey of solving coding challeng
 
 ## 🚀 Contest Performance  
 - **Contest Rating**: 1383.805  
-- **Global Ranking**: 780116 / 894850  
+- **Global Ranking**: 780690 / 895773  
 - **Contests Attended**: 3  
-- **Top Rank Achieved**: 87.37%  
+- **Top Rank Achieved**: 87.34%  
 
 ### 📈 Recent Contests
 | Contest | Rating | Rank | Problems Solved |
